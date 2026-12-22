@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-lancedb
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_lancedb-${{ version }}.tar.gz
-  sha256: cbdcf492ecb6a858beda18e7551021d07c258fe590e35b11a83502cc0113372c
+  sha256: e132deba061ba9f2d1d28149ff7a94d0edf4c4e170fec2f8965d0393ae462714
 
 build:
   number: 0
